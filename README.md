@@ -1,6 +1,6 @@
 # Lateral Attorney Jobs (2-5 Years Experience)
 
-**1,416 open roles at 252 employers** · updated December 22, 2026
+**1,410 open roles at 250 employers** · updated December 22, 2026
 
 Associate and counsel roles at law firms and in-house legal teams asking for 2 to 5 years of experience, by practice area: litigation, M&A, capital markets, IP, labor and employment, real estate, tax.
 
@@ -156,7 +156,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Cyber - Data Protection Microsoft Architect - Senior - Consulting | Seattle | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Paralegal/Administrative Assistant | Syracuse | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Litigation Senior Associate - Columbus | Columbus | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
-| *Members only* | 2026 Associate - Energy, Infrastructure and Commercial Transactions | See posting | 2026 FT Grad | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
+| *Members only* | 2026 Associate - Energy, Infrastructure and Commercial Transactions | See posting | 4+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Bankruptcy & Restructuring Associate - Connecticut | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Bankruptcy & Restructuring Associate - New Jersey | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Bankruptcy & Restructuring Associate - New York | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
@@ -169,7 +169,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | IP Litigation Associate | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | IP Patent Associate | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Labor & Employment Associate | See posting | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
-| *Members only* | Labor & Employment Mid Level Associate 2026 | See posting | 2026 FT Grad | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
+| *Members only* | Labor & Employment Mid Level Associate 2026 | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Labor & Employment Senior Associate | See posting | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Litigation Associate | See posting | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | *Members only* | Litigation Associate (Staff) | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
@@ -344,7 +344,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Senior Assistant General Counsel - Privacy, Data Innovation & Protection - | Mountain View | 5+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/intuit-senior-assistant-general-counsel-privacy-data-innovation-protection-88f95b5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Macquarie](https://www.bellavego.com/firms/macquarie?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Fund Finance Lawyer | New York | 3+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/macquarie-fund-finance-lawyer-81f4987?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Markets Product Compliance Officer, Vice President | New York | 5+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/citigroup-markets-product-compliance-officer-vice-president-ae2c916?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
-| [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Health Care & Policy (FDA) Associate - 2027 | Washington | 2027 FT Grad | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/alston-and-bird-health-care-policy-fda-associate-2027-4402fa7?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
+| [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Health Care & Policy (FDA) Associate - 2027 | Washington | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/alston-and-bird-health-care-policy-fda-associate-2027-4402fa7?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Banking and Financial Services (Public Finance) Associate - Pittsburgh, PA | Pittsburgh | 3+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/clark-hill-banking-and-financial-services-public-finance-associate-pittsburgh-pa-023e1c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Labor & Employment Associate - Detroit, MI | Detroit | 3+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/clark-hill-labor-employment-associate-detroit-mi-c331066?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Labor Relations Manager | Rosemont | 5+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-labor-relations-manager-091dad4?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
@@ -430,7 +430,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | Claims Rep Workers Compensation / Dedicated Client / Jurisdictions: GA, TN and KY (Remote) | Telecommuter GA | 2+ yrs | 2026-12-16 | [Apply](https://www.bellavego.com/jobs/sedgwick-claims-rep-workers-compensation-dedicated-client-jurisdictions-ga-tn-a-4cc8441?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 | [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) | RN Field Case Manager | Boston | 5+ yrs | 2026-12-16 | [Apply](https://www.bellavego.com/jobs/sedgwick-rn-field-case-manager-332a604?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs) |
 
-…and 1,016 more on [BellAveGo](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs).
+…and 1,010 more on [BellAveGo](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs).
 
 ## How this list works
 
