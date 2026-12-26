@@ -8,9 +8,9 @@ Associate and counsel roles at law firms and in-house legal teams that need 2 to
 2. A role is free for everyone once it is three days old. 23 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**1,009 open postings from 238 employers on our board** (812 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.search)
+**1,010 open postings from 239 employers on our board** (813 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.search)
 
-**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Hogan Lovells (24), Greenberg Traurig (22), Kelley Drye (21). 524 postings state pay and 15 state a closing date.
+**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Hogan Lovells (24), Greenberg Traurig (22), Kelley Drye (21). 525 postings state pay and 15 state a closing date.
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (23)](#new-in-the-last-3-days-23)
 
@@ -434,7 +434,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.firm) | [Senior Associate or Counsel (Real Estate - Minneapolis)](https://www.bellavego.com/jobs/saul-ewing-arnstein-senior-associate-or-counsel-real-estate-minneapolis-15d0533?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.role) | Minneapolis, MN | 3+ yrs (est.) |  | Dec 11 | [Apply](https://www.bellavego.com/jobs/saul-ewing-arnstein-senior-associate-or-counsel-real-estate-minneapolis-15d0533?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.apply) |
 | [Wilson Sonsini](https://www.bellavego.com/firms/wilson-sonsini?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.firm) | [Antitrust Associate - Litigation](https://www.bellavego.com/jobs/wilson-sonsini-antitrust-associate-litigation-d1af258?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.role) | See posting | 3+ yrs |  | Dec 11 | [Apply](https://www.bellavego.com/jobs/wilson-sonsini-antitrust-associate-litigation-d1af258?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.apply) |
 
-…and 433 more on [BellAveGo](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.more).
+…and 434 more on [BellAveGo](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.more).
 
 ## New in the last 3 days (23)
 
