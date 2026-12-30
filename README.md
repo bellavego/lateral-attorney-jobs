@@ -2,30 +2,48 @@
 
 Associate and counsel roles at law firms and in-house legal teams that need 2 to 5 years of experience: litigation, M&A, capital markets, IP, labor and employment, real estate, tax.
 
-**How to open a role**
+**878 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 20 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (20)](#new-in-the-last-3-days-20)
 
-**1,132 open postings from 284 employers on our board** (898 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.search)
+**Closing in the next 7 days (5 jobs)**
+
+- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY
+- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Western Union · Atlanta, GA +1
+- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · AEP · Columbus, OH · 1 more in the tables below
+- **Jan 4** · [Corporate Counsel: Americas Sales Legal (Hybrid)](https://www.bellavego.com/jobs/cisco-corporate-counsel-americas-sales-legal-hybrid-65dc374?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Cisco · Fulton, MD +4
+- [More closing dates](#more-closing-dates)
+
+**Newest free jobs**
+
+- [Counsel, Employment](https://www.bellavego.com/jobs/coinbase-counsel-employment-6bfbc67?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Coinbase · Remote · posted Dec 24
+- [Senior Attorney, Mid-Pacific Office](https://www.bellavego.com/jobs/earthjustice-senior-attorney-mid-pacific-office-911cd95?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Earthjustice · Honolulu, HI · posted Dec 24
+- [Associate Attorney](https://www.bellavego.com/jobs/levin-and-nalbandyan-associate-attorney-7814d62?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Levin and Nalbandyan · Studio City, Bakersfield · posted Dec 24
+- [Complex Litigation Associate Attorney](https://www.bellavego.com/jobs/chaffin-luhana-complex-litigation-associate-attorney-11acd02?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Chaffin Luhana · Stamford, CT · posted Dec 24
+- [Associate Criminal Defense Attorney](https://www.bellavego.com/jobs/ben-hall-law-associate-criminal-defense-attorney-14d9f8e?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Ben Hall Law · East Lansing, MI · posted Dec 24
+
+**Members can open 20 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-new) or [the titles below](#new-in-the-last-3-days-20). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs)
+
+**1,132 open postings from 284 employers on our board** (898 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 627 postings state pay and 15 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (20)](#new-in-the-last-3-days-20)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Dec 31 | Hodgson Russ | [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
-| Dec 31 | Western Union | [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
-| Jan 4 | AEP | [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing)<br>[Senior Counsel - Real Estate](https://www.bellavego.com/jobs/aep-senior-counsel-real-estate-fd9be2d?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
-| Jan 4 | Cisco | [Corporate Counsel: Americas Sales Legal (Hybrid)](https://www.bellavego.com/jobs/cisco-corporate-counsel-americas-sales-legal-hybrid-65dc374?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Dow | [Counsel - Environmental, Health & Safety](https://www.bellavego.com/jobs/dow-counsel-environmental-health-safety-4d3579c?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Perkins Coie | [Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a653a90?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing)<br>[Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a23265a?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Salesforce | [Corporate Counsel, Commercial Legal](https://www.bellavego.com/jobs/salesforce-corporate-counsel-commercial-legal-5739297?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 16 | Columbia Threadneedle | [Senior Counsel-Litigation](https://www.bellavego.com/jobs/columbia-threadneedle-senior-counsel-litigation-221ec3d?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
+| Jan 16 | Kane Russell Coleman Logan | [Associate - Injury Litigation](https://www.bellavego.com/jobs/kane-russell-coleman-logan-associate-injury-litigation-0253114?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
+| Jan 31 | Fiserv | [Corporate and Securities Counsel](https://www.bellavego.com/jobs/fiserv-corporate-and-securities-counsel-c1875bd?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
+| Feb 21 | Skadden | [New York - Mergers & Acquisitions Mid-Level Associate (CG10334011)](https://www.bellavego.com/jobs/skadden-new-york-mergers-acquisitions-mid-level-associate-cg10334011-62fed07?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
+| Apr 9 | Winstead | [Austin Business Litigation Associate](https://www.bellavego.com/jobs/winstead-austin-business-litigation-associate-329d144?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.deadlines).
 
