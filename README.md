@@ -2,20 +2,20 @@
 
 Associate and counsel roles at law firms and in-house legal teams that need 2 to 5 years of experience: litigation, M&A, capital markets, IP, labor and employment, real estate, tax.
 
-**907 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
+**907 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (21)](#new-in-the-last-3-days-21)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 21 newest roles here now ([titles](#new-in-the-last-3-days-21)).
 
 **Closing in the next 7 days (7 jobs)**
 
-- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK
-- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY
-- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Western Union · Atlanta, GA +1
-- **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1
-- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · AEP · Columbus, OH · 1 more in the tables below
+- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK · $220K-$270K a year
+- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY · $128K-$148K a year
+- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Western Union · Atlanta, GA +1 · $170K-$225K a year
+- **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1 · $162K-$244K a year
+- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · AEP · Columbus, OH · $137K-$178K a year · 1 more in the tables below
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (21)](#new-in-the-last-3-days-21)
 
 **Newest free jobs**
 
@@ -23,9 +23,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (2
 - [Associate, Employment Litigation](https://www.bellavego.com/jobs/constangy-brooks-smith-prophete-associate-employment-litigation-629fbce?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Constangy Brooks Smith & Prophete · Winston-Salem · posted Dec 28
 - [Health Law Of Counsel or Shareholder; Senior Housing and Long Term Care…](https://www.bellavego.com/jobs/baker-donelson-health-law-of-counsel-or-shareholder-senior-housing-and-long-term-care-2384aeb?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Baker Donelson · Alexandria, VA +25 · posted Dec 28
 - [CAU Supervising Attorney](https://www.bellavego.com/jobs/defender-association-of-philadelphia-cau-supervising-attorney-6908173?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Defender Association of Philadelphia · Philadelphia, PA · posted Dec 28
-- [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Simpson Thacher · New York, NY · posted Dec 28
-
-**A free account opens 21 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-new) or [the titles below](#new-in-the-last-3-days-21). Sign in with Google, no card.
+- [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Simpson Thacher · New York, NY · $175K-$215K a year · posted Dec 28
 
 **Closest lists:** [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs)
 
@@ -33,7 +31,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (2
 
 **Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 19 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -516,4 +514,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/lateral-attorney-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/lateral-attorney-jobs/issues/new).
