@@ -6,13 +6,11 @@ Associate and counsel roles at law firms and in-house legal teams that need 2 to
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 18 newest roles here now ([titles](#new-in-the-last-3-days-18)).
 
-**Closing in the next 7 days (7 jobs)**
+**Closing in the next 7 days (4 jobs)**
 
-- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK · $220K-$270K a year
-- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY · $128K-$148K a year
-- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Western Union · Atlanta, GA +1 · $170K-$225K a year
 - **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1 · $162K-$244K a year
 - **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · AEP · Columbus, OH · $137K-$178K a year · 1 more in the tables below
+- **Jan 4** · [Corporate Counsel: Americas Sales Legal (Hybrid)](https://www.bellavego.com/jobs/cisco-corporate-counsel-americas-sales-legal-hybrid-65dc374?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · Cisco · Fulton, MD +4 · $215K-$312K a year
 - [More closing dates](#more-closing-dates)
 
 Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
@@ -29,7 +27,7 @@ Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
 
 **1,175 open postings from 299 employers on our board** (925 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 19 state a closing date.
+**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 16 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
@@ -37,7 +35,6 @@ Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 4 | Cisco | [Corporate Counsel: Americas Sales Legal (Hybrid)](https://www.bellavego.com/jobs/cisco-corporate-counsel-americas-sales-legal-hybrid-65dc374?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Dow | [Counsel - Environmental, Health & Safety](https://www.bellavego.com/jobs/dow-counsel-environmental-health-safety-4d3579c?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Perkins Coie | [Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a653a90?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing)<br>[Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a23265a?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 9 | Salesforce | [Corporate Counsel, Commercial Legal](https://www.bellavego.com/jobs/salesforce-corporate-counsel-commercial-legal-5739297?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
@@ -45,6 +42,7 @@ Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
 | Jan 16 | Kane Russell Coleman Logan | [Associate - Injury Litigation](https://www.bellavego.com/jobs/kane-russell-coleman-logan-associate-injury-litigation-0253114?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 20 | US Court of Appeals for the Ninth Circuit | [Staff Attorney](https://www.bellavego.com/jobs/us-court-of-appeals-for-the-ninth-circui-staff-attorney-48dd337?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 | Jan 31 | Fiserv | [Corporate and Securities Counsel](https://www.bellavego.com/jobs/fiserv-corporate-and-securities-counsel-c1875bd?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
+| Feb 12 | Holland and Hart | [Energy, Environment, and Natural Resources Associate (2-7 years): Boise](https://www.bellavego.com/jobs/holland-and-hart-energy-environment-and-natural-resources-associate-2-7-years-boise-c3d62f9?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.deadlines).
 
