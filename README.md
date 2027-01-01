@@ -2,7 +2,7 @@
 
 Associate and counsel roles at law firms and in-house legal teams that need 2 to 5 years of experience: litigation, M&A, capital markets, IP, labor and employment, real estate, tax.
 
-**907 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
+**907 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 18 newest roles here now ([titles](#new-in-the-last-3-days-18)).
 
@@ -24,12 +24,6 @@ Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
 - [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Simpson Thacher · New York, NY · $175K-$215K a year · posted Dec 28
 
 **Closest lists:** [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs)
-
-**1,175 open postings from 299 employers on our board** (925 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 16 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -478,9 +472,17 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Seattle - Junior Employment Litigation Associate | Seattle, WA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=8fe5e73&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Senior Manager, Senior Counsel - Retail Bank Product & Platforms | McLean, VA +3 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=c32aa33&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 
+## This list in numbers
+
+**1,175 open postings from 299 employers on our board** (925 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 16 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
