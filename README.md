@@ -4,7 +4,7 @@ Associate and counsel roles at law firms and in-house legal teams that need 2 to
 
 **907 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 21 newest roles here now ([titles](#new-in-the-last-3-days-21)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 18 newest roles here now ([titles](#new-in-the-last-3-days-18)).
 
 **Closing in the next 7 days (7 jobs)**
 
@@ -15,7 +15,7 @@ Associate and counsel roles at law firms and in-house legal teams that need 2 to
 - **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-closing) · AEP · Columbus, OH · $137K-$178K a year · 1 more in the tables below
 - [More closing dates](#more-closing-dates)
 
-Jump to: [New in the last 3 days (21)](#new-in-the-last-3-days-21)
+Jump to: [New in the last 3 days (18)](#new-in-the-last-3-days-18)
 
 **Newest free jobs**
 
@@ -25,9 +25,9 @@ Jump to: [New in the last 3 days (21)](#new-in-the-last-3-days-21)
 - [CAU Supervising Attorney](https://www.bellavego.com/jobs/defender-association-of-philadelphia-cau-supervising-attorney-6908173?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Defender Association of Philadelphia · Philadelphia, PA · posted Dec 28
 - [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.top-free) · Simpson Thacher · New York, NY · $175K-$215K a year · posted Dec 28
 
-**Closest lists:** [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs)
+**Closest lists:** [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs)
 
-**1,175 open postings from 299 employers on our board** (928 different jobs; some are posted once per office).
+**1,175 open postings from 299 employers on our board** (925 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** DLA Piper (50), Wilson Sonsini (28), Morgan and Morgan (27), Greenberg Traurig (26), Hogan Lovells (24), Kelley Drye (21). 684 postings state pay and 19 state a closing date.
 
@@ -455,7 +455,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 …and 610 more on [BellAveGo](https://www.bellavego.com/law/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.more).
 
-## New in the last 3 days (21)
+## New in the last 3 days (18)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.new-trial) with a Google account, no card.
 
@@ -469,10 +469,8 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Associate Attorney (Warranty Litigation 3-5 Years) | San Diego, Costa Mesa, San Jose +1 | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3e0d6f8&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Associate Attorney (Warranty Litigation 4-6 Years) | San Diego, Costa Mesa, San Jose +1 | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ef31983&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Associate Attorney (Warranty Litigation 5-7 Years) | San Diego, Costa Mesa, Torrance | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1b936c1&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
-| Associate Attorney | Kansas City, MO | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a6e7843&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Products Liability Litigation - Associate (Junior to Mid-Level) | Sacramento, CA | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d8a10e2&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Community Association (HOA) Attorney - Remote, Florida | Jacksonville, FL | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=62e59a1&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
-| Patent Development & Strategy Associate | Palo Alto, CA +3 | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b6e537e&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Product Counsel | Long Beach, CA | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3fcd910&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Vice President, Decentralized Finance OnChain Counsel - Corporate | New York, NY | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3105dca&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Government Contracts and Regulation Associate - Flexible Location | See posting | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/regulatory-healthcare-law?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b3051b4&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
@@ -481,7 +479,6 @@ These are the newest roles on our board. The employer shows here on the date giv
 | San Francisco - Mid-Level Employment Litigation Associate | San Francisco, CA | 4+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=067b1ac&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Seattle - Junior Employment Litigation Associate | Seattle, WA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=8fe5e73&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 | Senior Manager, Senior Counsel - Retail Bank Product & Platforms | McLean, VA +3 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=c32aa33&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
-| Attorney IV | Wake County, NC | 4+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ab61478&utm_source=github&utm_medium=list&utm_campaign=lateral-attorney-jobs&utm_content=lateral-attorney-jobs.locked-trial) |
 
 ## How to read this list
 
